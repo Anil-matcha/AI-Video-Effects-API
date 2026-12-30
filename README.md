@@ -6,6 +6,7 @@ Turn a still image into a video with a named effect — viral transformations, c
 
 ## Related Projects
 
+- [AI Video Effects API on Hugging Face](https://huggingface.co/Muapi/AI-Video-Effects-API)
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [AI-Photo-Effects-API](https://github.com/Anil-matcha/AI-Photo-Effects-API) — Companion guide for 48 photo effects (figurines, comics, decade looks) on still images.
 - [AI-Video-Editing-API](https://github.com/Anil-matcha/AI-Video-Editing-API) — Restyle, extend, reframe and clip existing video.
